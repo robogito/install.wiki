@@ -3,8 +3,8 @@ Repo anlegen
 * danach auf dem Host und verbinden
 
 SSH
-* Schlüssel generieren
-* Schlüssel aktivieren auf dem Host
+* Schlüssel prüfen und ggf. generieren `ls -lah ~/.ssh`, `ssh-keygen -t ed25519 -C "your_email@example.com"`
+* Schlüssel aktivieren auf dem Host: `eval `ssh-agent -s``
 * Schlüssel eintragen bei Git
 * Repo auf dem Host mit SSH einrichten
 `git remote -v`
